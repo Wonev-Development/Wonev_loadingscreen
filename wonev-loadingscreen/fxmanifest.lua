@@ -1,7 +1,6 @@
 fx_version 'cerulean'
 game 'gta5'
 
-author 'İsotMu'
 description 'Loading screen with cinematic background and community panels'
 version '1.4.0'
 
